@@ -1,0 +1,10 @@
+{
+  "version": "1.0.1",
+  "isSemver": true,
+  "targetVersions": {
+    "ios": [
+      "1.0.0"
+    ]
+  },
+  "releaseNotes": "\n### Patch Changes\n\n- 5c84450: Tap one of your own frames in Studio to shoot with it, or its three dots to share, edit or delete it. Google sign-in now says when it did not go through. No ad after a permission prompt or an account picker."
+}
