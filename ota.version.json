@@ -1,10 +1,13 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "isSemver": true,
   "targetVersions": {
     "android": [
       "1.0.0"
     ]
   },
-  "releaseNotes": "\n### Patch Changes\n\n- 5c84450: Tap one of your own frames in Studio to shoot with it, or its three dots to share, edit or delete it. Google sign-in now says when it did not go through. No ad after a permission prompt or an account picker."
+  "releaseNotes": "\n### Patch Changes\n\n- d2b42c8: ## vi\n  \n  ### New\n  \n  - Có bản mới là Poki hỏi ngay khi bạn mở app, kèm danh sách những gì thay đổi\n  \n  ### Fix\n  \n  - Bản cập nhật chỉ tải khi bạn bấm \"Cập nhật ngay\", không còn tự tải ngầm\n  - Đang mở máy ảnh hay đang chia sẻ khung thì việc cập nhật sẽ đợi bạn xong\n  \n  ## en\n  \n  ### New\n  \n  - Poki asks about a new version as soon as you open the app, with a list of what changed\n  \n  ### Fix\n  \n  - An update downloads only when you tap \"Update now\", never on its own\n  - Updating waits while the camera is open or a frame is still being shared",
+  "patches": {
+    "1.0.1": "patches/1.0.1-1.0.2.zip"
+  }
 }
