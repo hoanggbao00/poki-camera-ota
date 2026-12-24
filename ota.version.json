@@ -1,13 +1,13 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "isSemver": true,
   "targetVersions": {
     "android": [
       "1.0.0"
     ]
   },
-  "releaseNotes": "\n### Patch Changes\n\n- d2b42c8: ## vi\n  \n  ### New\n  \n  - Có bản mới là Poki hỏi ngay khi bạn mở app, kèm danh sách những gì thay đổi\n  \n  ### Fix\n  \n  - Bản cập nhật chỉ tải khi bạn bấm \"Cập nhật ngay\", không còn tự tải ngầm\n  - Đang mở máy ảnh hay đang chia sẻ khung thì việc cập nhật sẽ đợi bạn xong\n  \n  ## en\n  \n  ### New\n  \n  - Poki asks about a new version as soon as you open the app, with a list of what changed\n  \n  ### Fix\n  \n  - An update downloads only when you tap \"Update now\", never on its own\n  - Updating waits while the camera is open or a frame is still being shared",
+  "releaseNotes": "\n### Patch Changes\n\n- d2c562a: ## vi\n  \n  ### Fix\n  \n  - Cải thiện tính năng Update\n  \n  ## en\n  \n  ### Fix\n  \n  - Improved the Update feature",
   "patches": {
-    "1.0.1": "patches/1.0.1-1.0.2.zip"
+    "1.0.2": "patches/1.0.2-1.0.3.zip"
   }
 }
