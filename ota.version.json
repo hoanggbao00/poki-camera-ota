@@ -1,13 +1,13 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "isSemver": true,
   "targetVersions": {
     "ios": [
       "1.0.0"
     ]
   },
-  "releaseNotes": "\n### Patch Changes\n\n- d2c562a: ## vi\n  \n  ### Fix\n  \n  - Cải thiện tính năng Update\n  \n  ## en\n  \n  ### Fix\n  \n  - Improved the Update feature",
+  "releaseNotes": "\n### Patch Changes\n\n- 05e9f45: ## vi\n  \n  ### New\n  \n  - Tết đến rồiiiii 🧧\n  - Sắm áo mới cho Poki\n  - Thêm giao diện Tết cổ truyền\n  - Thêm các khung mới phục vụ các vợ iu ngày Tết\n  - Cải thiện khả năng kiếm bạc của Poki với Ads\n  - Cải thiện hiệu năng\n  \n  ## en\n  \n  ### New\n  \n  - Tet is hereeeee 🧧\n  - New clothes for Poki\n  - A traditional Vietnamese New Year theme\n  - New frames for your Tet photos\n  - Poki got better at earning its pocket money from ads\n  - Better performance",
   "patches": {
-    "1.0.2": "patches/1.0.2-1.0.3.zip"
+    "1.0.3": "patches/1.0.3-1.0.4.zip"
   }
 }
