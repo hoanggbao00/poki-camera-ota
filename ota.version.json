@@ -1,19 +1,19 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "isSemver": true,
   "targetVersions": {
     "ios": [
       "1.0.0"
     ]
   },
-  "releaseNotes": "\n### Patch Changes\n\n- 77d5874: ## vi\n  \n  # :star: Thông báo\n  \n  - Thêm thông báo khi có bản cập nhật, khung mới hoặc tính năng mới\n  \n  ## genz\n  \n  # :star: Loa phường\n  \n  - Thêm thông báo khi có bản cập nhật, khung mới hoặc tính năng mới\n  \n  ## en\n  \n  # :star: Notifications\n  \n  - Get notified about updates, new frames and new features",
+  "releaseNotes": "\n### Patch Changes\n\n- 764243a: ## vi\n  \n  # :photo: Tạo khung\n  \n  - Cải thiện thao tác với khung và ảnh mẫu\n  \n  # :camera: Camera\n  \n  - Sửa lỗi các khung trong camera bị mất khi chuyển tag\n  \n  # :heart: Phản hồi\n  \n  - Sửa lỗi không tải được ảnh lên\n  \n  ## en\n  \n  # :photo: Frame editor\n  \n  - Easier to work with frames and example photos\n  \n  # :camera: Camera\n  \n  - Fixed frames disappearing in the camera when switching tags\n  \n  # :heart: Feedback\n  \n  - Fixed photos failing to upload",
   "patches": {
-    "1.0.5": "patches/1.0.5-1.0.6.zip"
+    "1.0.6": "patches/1.0.6-1.0.7.zip"
   },
   "sizes": {
-    "full": 5671142,
+    "full": 5688384,
     "patches": {
-      "1.0.5": 2506297
+      "1.0.6": 2592981
     }
   },
   "logos": {
