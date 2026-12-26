@@ -1,13 +1,23 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "isSemver": true,
   "targetVersions": {
     "android": [
       "1.0.0"
     ]
   },
-  "releaseNotes": "\n### Patch Changes\n\n- 05e9f45: ## vi\n  \n  ### New\n  \n  - Tết đến rồiiiii 🧧\n  - Sắm áo mới cho Poki\n  - Thêm giao diện Tết cổ truyền\n  - Thêm các khung mới phục vụ các vợ iu ngày Tết\n  - Cải thiện khả năng kiếm bạc của Poki với Ads\n  - Cải thiện hiệu năng\n  \n  ## en\n  \n  ### New\n  \n  - Tet is hereeeee 🧧\n  - New clothes for Poki\n  - A traditional Vietnamese New Year theme\n  - New frames for your Tet photos\n  - Poki got better at earning its pocket money from ads\n  - Better performance",
+  "releaseNotes": "\n### Patch Changes\n\n- ab5104f: ## vi\n  \n  # :camera: Camera xịn hơn\n  \n  - Hiển thị thêm khung gợi ý trong camera\n  - Sửa lỗi không mở khoá AE/AF khi đóng camera\n  \n  # :sparkle: AI khôn hơn\n  \n  - Cải thiện trí khôn của AI gợi ý\n  \n  # :star: Giao diện\n  \n  - Bỏ bông hoa khỏi tiêu đề các tab vì bị chê xấu\n  \n  ## en\n  \n  # :camera: A better camera\n  \n  - More suggested frames inside the camera\n  - Fixed the AE/AF lock staying on after the camera was closed\n  \n  # :sparkle: Smarter AI\n  \n  - AI suggestions got smarter\n  \n  # :star: Look\n  \n  - No more flower in the tab titles: you told us it was ugly",
   "patches": {
-    "1.0.3": "patches/1.0.3-1.0.4.zip"
+    "1.0.4": "patches/1.0.4-1.0.5.zip"
+  },
+  "sizes": {
+    "full": 5678330,
+    "patches": {
+      "1.0.4": 2541981
+    }
+  },
+  "logos": {
+    "usual": "logos/6cb862e2bf43.webp",
+    "tet": "logos/ecdf4105fda3.webp"
   }
 }
